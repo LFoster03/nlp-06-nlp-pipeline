@@ -20,8 +20,12 @@ authors:
     orcid: "https://orcid.org/0000-0001-6165-7389"
     affiliation: "Northwest Missouri State University, USA"
 
-repository-code: "https://github.com/denisecase/nlp-06-nlp-pipeline"
-url: "https://github.com/denisecase/nlp-06-nlp-pipeline"
+  - family-names: Foster
+    given-names: Linday
+    affiliation: "Northwest Missouri State University, USA"
+
+repository-code: "https://github.com/LFoster03/nlp-06-nlp-pipeline"
+url: "https://github.com/LFoster03/nlp-06-nlp-pipeline"
 license: MIT
 
 abstract: |
