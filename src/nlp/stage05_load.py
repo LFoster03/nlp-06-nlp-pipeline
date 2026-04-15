@@ -1,6 +1,5 @@
 """
 src/nlp/stage04_load.py
-(NO EDITS REQUIRED IN THIS FILE IF USING THE SAME PACKAGES)
 
 Source: DataFrame (in this case, a Pandas DataFrame, change if using polars)
 Sink: CSV file

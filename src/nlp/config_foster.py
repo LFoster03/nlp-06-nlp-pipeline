@@ -1,8 +1,7 @@
 """
-src/nlp/config_case.py - Module 5 Configuration
-(COPY AND MODIFY THIS FILE - do not edit the original)
+src/nlp/config_foster.py - Module 5 Configuration
 
-Stores configuration values for the web document EVTL pipeline.
+Stores configuration values for the web document Foster pipeline.
 Source: arXiv abstract page for "Agents of Chaos" (2602.20021)
 
 Purpose
@@ -19,7 +18,7 @@ Notes
 Following our process, do NOT edit this _case file directly,
 keep it as a working example.
 
-In your custom project,copy this _case.py file and
+In your custom project,copy this _foster.py file and
 append with _yourname.py instead.
 
 Then edit your copied Python file to change:
@@ -33,8 +32,7 @@ from pathlib import Path
 # API CONFIGURATION
 # ============================================================
 
-# TODO: In your custom app, change the URL to work with a different page.
-PAGE_URL: str = "https://arxiv.org/abs/2602.20021"
+PAGE_URL: str = "https://arxiv.org/abs/2604.05917"
 
 # Let them know who we are (and that we're doing educational web mining).
 HTTP_REQUEST_HEADERS: dict = {
@@ -50,5 +48,5 @@ DATA_PATH: Path = ROOT_PATH / "data"
 RAW_PATH: Path = DATA_PATH / "raw"
 PROCESSED_PATH: Path = DATA_PATH / "processed"
 
-RAW_HTML_PATH: Path = RAW_PATH / "foster_raw.html"
-PROCESSED_CSV_PATH: Path = PROCESSED_PATH / "foster_processed.csv"
+RAW_HTML_PATH: Path = RAW_PATH / "new_arvix_raw.html"
+PROCESSED_CSV_PATH: Path = PROCESSED_PATH / "new_arvix_processed.csv"

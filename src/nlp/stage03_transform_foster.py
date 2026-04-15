@@ -1,6 +1,5 @@
 """
 stage03_transform_foster.py
-(EDIT YOUR COPY OF THIS FILE)
 
 Source: validated BeautifulSoup object
 Sink:   analysis-ready Pandas DataFrame

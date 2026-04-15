@@ -253,7 +253,7 @@ def run_analyze(
     _plot_top_tokens(
         tokens=tokens,
         top_n=top_n,
-        output_path=output_dir / "foster_top_tokens.png",
+        output_path=output_dir / "new_arvix_top_tokens.png",
         title=f"Top {top_n} Tokens: {title}",
         LOG=LOG,
     )
@@ -275,7 +275,7 @@ def run_analyze(
 
     _plot_wordcloud(
         text=tokens_str,
-        output_path=output_dir / "foster_wordcloud.png",
+        output_path=output_dir / "new_arvix_wordcloud.png",
         title=f"Word Cloud: {title}",
         LOG=LOG,
     )

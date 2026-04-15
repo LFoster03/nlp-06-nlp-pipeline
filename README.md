@@ -229,9 +229,15 @@ git push -u origin main
 
 ## Technical Modifications and New Skills
 
+## Technical Modifications and New Skills
+
 - **Top Tokens**: I reduced the number of top tokens from 20 to 10 to create a clearer and more focused visualization of the most important terms.
-  - **Observations**: The word cloud has the word vulnerabilities as a large text while the top 20 tokens didn't have that one.
-- **New Arvix**:
+  - **Observations**: With fewer tokens displayed, key terms such as "vulnerabilities" become more prominent in the visualization, whereas they were less noticeable when showing the top 20 tokens.
+
+- **New arXiv Paper**: [View on arXiv](https://arxiv.org/abs/2604.05917)
+  - **Observations**: Comparing the word cloud and bar chart to previous runs shows how different papers emphasize different key terms. The visualizations provide a quick, high-level view of each paper’s main topics and focus areas.
+
+### This demonstrates how small changes in analysis parameters can impact interpretability.
 
 </details>
 
@@ -398,7 +404,7 @@ Pipeline executed successfully!
 ========================
 ```
 
-## References (Optional)
+## References
 
 - Turing (1950). *Computing Machinery and Intelligence*. https://www.csee.umbc.edu/courses/471/papers/turing.pdf
 - Weizenbaum (1966). *ELIZA—A Computer Program for the Study of Natural Language Communication Between Man and Machine*. https://dl.acm.org/doi/10.1145/365153.365168
@@ -406,6 +412,7 @@ Pipeline executed successfully!
 - Pennington et al. (2014). *GloVe: Global Vectors for Word Representation*. https://nlp.stanford.edu/projects/glove/
 - Vaswani et al. (2017). *Attention Is All You Need*. https://arxiv.org/abs/1706.03762
 - Shapira et al. (2026). *Agents of Chaos*. https://arxiv.org/abs/2602.20021
+- Lis et al. (2026). *An 18 - 25 GHz spectroscopic survey of southern hemisphere dense cores*. https://arxiv.org/abs/2604.05917
 
 ## Enhancements
 
@@ -429,15 +436,13 @@ of the pipeline.
 
 ## Example Output
 
-<!-- TODO: change image links to point to your outputs -->
-<!-- For example:
 
-![Bar Chart](./data/processed/yourname_top_tokens.png)
+![Tokens Bar Chart](./data/processed/foster_top_tokens.png)
 
-![Word Cloud](./data/processed/yourname_wordcloud.png)
+![Tokens Word Cloud](./data/processed/foster_wordcloud.png)
 
 -->
 
-![Bar Chart](./docs/images/case_top_tokens.png)
+![New Bar Chart](./docs/images/new_arvix_top_tokens.png)
 
-![Word Cloud](./docs/images/case_wordcloud.png)
+![New Word Cloud](./docs/images/new_arvix_wordcloud.png)
