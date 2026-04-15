@@ -239,6 +239,19 @@ git push -u origin main
 
 ### This demonstrates how small changes in analysis parameters can impact interpretability.
 
+## Output
+
+
+![Tokens Bar Chart](./data/processed/foster_top_tokens.png)
+
+![Tokens Word Cloud](./data/processed/foster_wordcloud.png)
+
+-->
+
+![New Bar Chart](./docs/images/new_arvix_top_tokens.png)
+
+![New Word Cloud](./docs/images/new_arvix_wordcloud.png)
+
 </details>
 
 ## Notes
@@ -433,16 +446,3 @@ so later steps can run without errors or unexpected results.
 In this project, validation is implemented directly,
 so all checks are visible, repeatable, and easy to review as part
 of the pipeline.
-
-## Example Output
-
-
-![Tokens Bar Chart](./data/processed/foster_top_tokens.png)
-
-![Tokens Word Cloud](./data/processed/foster_wordcloud.png)
-
--->
-
-![New Bar Chart](./docs/images/new_arvix_top_tokens.png)
-
-![New Word Cloud](./docs/images/new_arvix_wordcloud.png)
