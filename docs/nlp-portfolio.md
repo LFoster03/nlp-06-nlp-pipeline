@@ -12,10 +12,10 @@ This portfolio summarizes my work in Web Mining and Applied NLP, demonstrating h
 
 I implemented several core NLP techniques in this project:
 
-- **Tokenization**: Broke extracted text into individual words for analysis
-- **Text Cleaning and Normalization**: Removed HTML tags, punctuation, and standardized text to lowercase
-- **Frequency Analysis (Unigram)**: Counted word occurrences to identify important terms
-- **Web Scraping / HTML Extraction**: Collected and parsed HTML data from an arXiv page
+- **Tokenization**: Broke extracted text into individual words for analysis.
+- **Text Cleaning and Normalization**: Used spaCy to remove stopwords, punctuation, and normalize text.
+- **Frequency Analysis (Unigram)**: Counted word occurrences to identify important terms.
+- **Web Scraping / HTML Extraction**: Collected and parsed HTML data from an arXiv page.
 
 Evidence:
 - Configuration file: `src/nlp/config_foster.py`
@@ -30,6 +30,7 @@ The data source for this project was an arXiv research paper abstract:
 
 - Source URL: https://arxiv.org/abs/2604.05917
 - Data type: HTML document
+- Raw HTML stored at: `data/raw/new_arvix_raw.html`
 
 Challenges:
 - Extracting meaningful content from structured HTML
@@ -41,7 +42,14 @@ These were handled using targeted parsing techniques and structured extraction.
 
 ## Pipeline Structure (EVTL)
 
-I implemented a structured NLP pipeline using the EVTL framework, which is a standard way to process text through multiple steps to generate insights :contentReference[oaicite:1]{index=1}.
+I implemented a structured NLP pipeline using the EVTL framework, which is a standard way to process text through multiple steps to generate insights.
+
+Evidence:
+- Extract stage: `src/nlp/stage01_extract.py`
+- Validate stage: `src/nlp/stage02_validate_foster.py`
+- Transform stage: `src/nlp/stage03_transform_foster.py`
+- Analyze stage: `scr/nlp/stage04_analyze_foster.py`
+- Load stage: `src/nlp/stage05_load.py`
 
 **Extract**
 - Retrieved HTML using the configured URL
@@ -65,7 +73,16 @@ I implemented a structured NLP pipeline using the EVTL framework, which is a sta
 I computed the following signals:
 
 - Word frequency (most common tokens)
-- Token distribution across the abstract
+- Token count and unique token count
+- Type-token ratio (measure of vocabulary diversity)
+- Author count and metadata extraction
+
+These signals were generated during the transformation and analysis stages and stored in:
+- `data/processed/new_arvix_processed.csv`
+
+I also generated visual outputs:
+- Bar chart of top tokens: `docs/images/new_arvix_top_tokens.png`
+- Word cloud visualization: `docs/images/new_arvix_wordcloud.png`
 
 These methods reflect unigram-based NLP analysis, where patterns in word frequency help identify key topics in text.
 
@@ -75,11 +92,12 @@ These methods reflect unigram-based NLP analysis, where patterns in word frequen
 
 The analysis revealed several useful patterns:
 
-- Frequently occurring words highlighted the main topic of the research paper
-- Technical terms appeared more often than general language
-- Cleaning the data improved the visibility of meaningful keywords
+- The abstract contained over 121 cleaned tokens, indicating dense technical content
+- A high type-token ratio showed strong vocabulary diversity
+- Frequently occurring words highlighted key themes such as system behavior and vulnerabilities
+- Visualizations (bar chart and word cloud) made dominant terms easier to interpret
 
-This demonstrates how simple NLP techniques can extract useful insights from unstructured text.
+These results demonstrate how combining frequency analysis with derived metrics improves understanding of unstructured text.
 
 ---
 
@@ -99,10 +117,12 @@ This demonstrates how simple NLP techniques can extract useful insights from uns
 
 - Building structured NLP pipelines using Python
 - Extracting and parsing HTML data using BeautifulSoup
+- Using spaCy for text processing and linguistic analysis
 - Cleaning and normalizing unstructured text data
 - Performing frequency-based text analysis (unigram models)
 - Organizing processed data into structured formats (CSV)
 - Communicating technical results using Markdown documentation
+- Generating NLP visualizations (bar charts and word clouds)
 
 ---
 
@@ -110,101 +130,7 @@ This demonstrates how simple NLP techniques can extract useful insights from uns
 
 - Module 6 repository: https://github.com/LFoster03/nlp-06-nlp-pipeline
 
-
-
-
-
-
-## NLP Techniques Implemented
-
-In this project, I implemented several core NLP techniques:
-
-- **Tokenization**: Broke extracted text into individual words for analysis
-- **Text Cleaning and Normalization**: Removed HTML tags, punctuation, and normalized text to lowercase
-- **Frequency Analysis (Unigram)**: Counted word occurrences to identify common terms
-- **Web Scraping / HTML Extraction**: Parsed HTML from an arXiv abstract page using a structured pipeline
-- **Data Structuring**: Converted extracted content into a structured CSV format for analysis
-
-Example output:
-- Processed file: `data/processed/new_arvix_processed.csv`
-
-## Systems and Data Sources
-
-The primary data source was an arXiv research paper abstract:
-
-- Source URL: https://arxiv.org/abs/2604.05917
-- Data type: HTML web page
-- Extracted content: Title, abstract text, and metadata
-
-Challenges:
-- HTML structure required parsing specific tags
-- Needed to isolate meaningful text from page layout elements
-
-Tools used:
-- Python
-- BeautifulSoup (for HTML parsing)
-
-## Pipeline Structure (EVTL)
-
-The project follows an Extract → Validate → Transform → Load pipeline:
-
-**Extract**
-- Retrieved HTML using `PAGE_URL` in `config_foster.py`
-- Saved raw HTML to: `data/raw/new_arvix_raw.html`
-
-**Validate**
-- Checked that HTML content was successfully retrieved
-- Ensured expected tags (title, abstract) were present
-
-**Transform**
-- Parsed HTML using BeautifulSoup
-- Cleaned and tokenized text
-- Performed word frequency analysis
-
-**Load**
-- Saved structured results to:
-  - `data/processed/new_arvix_processed.csv`
-
-## Signals and Analysis Methods
-
-The following signals were computed:
-
-- **Word Frequency**: Identified the most common terms in the abstract
-- **Token Distribution**: Measured how often words appeared
-- **Basic Context Signals**: Observed co-occurrence of important terms
-
-These methods relate to early NLP models such as unigram and n-gram models, where patterns in word frequency help predict likely text sequences.
-
-## Insights
-
-The analysis revealed several key patterns:
-
-- Frequently used terms highlighted the main topic of the research paper
-- Technical vocabulary appeared consistently, indicating domain-specific language
-- Common words were filtered out, making meaningful keywords more visible
-
-These insights demonstrate how even simple frequency-based methods can extract useful information from unstructured text.
-
-## Representative Work
-
-### Project 1: arXiv Web Mining Pipeline
-- [View Project](PASTE_YOUR_GITHUB_LINK_HERE)
-- Extracts and analyzes research paper abstracts using a structured NLP pipeline.
-- Demonstrates web scraping, text cleaning, and frequency analysis.
-
-### Project 2: (Add another if you have one)
-- [View Project](LINK)
-- Brief description
-
-## Skills
-
-- Building end-to-end NLP pipelines (Extract → Validate → Transform → Load)
-- Web scraping and HTML parsing using Python and BeautifulSoup
-- Cleaning and normalizing unstructured text data
-- Performing frequency-based text analysis (unigram models)
-- Structuring data into CSV format for analysis
-- Managing project configuration using Python modules
-- Communicating technical results using Markdown
+---
 
 ## Connection to Language Models
 
