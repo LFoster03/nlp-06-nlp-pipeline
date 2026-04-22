@@ -18,9 +18,9 @@ I implemented several core NLP techniques in this project:
 - **Web Scraping / HTML Extraction**: Collected and parsed HTML data from an arXiv page.
 
 Evidence:
-- Configuration file: `src/nlp/config_foster.py`
-- Transformation logic: `src/nlp/stage03_transform_foster.py`
-- Output file: `data/processed/new_arvix_processed.csv`
+- Configuration file: [src/nlp/config_foster.py](https://github.com/LFoster03/nlp-06-nlp-pipeline/blob/main/src/nlp/config_foster.py)
+- Transformation logic: [src/nlp/stage03_transform_foster.py](https://github.com/LFoster03/nlp-06-nlp-pipeline/blob/main/src/nlp/stage03_transform_foster.py)
+- Output file: [data/processed/new_arvix_processed.csv](https://github.com/LFoster03/nlp-06-nlp-pipeline/blob/main/data/processed/new_arvix_processed.csv)
 
 ---
 
@@ -30,7 +30,7 @@ The data source for this project was an arXiv research paper abstract:
 
 - Source URL: https://arxiv.org/abs/2604.05917
 - Data type: HTML document
-- Raw HTML stored at: `data/raw/new_arvix_raw.html`
+- Raw HTML stored at: [data/raw/new_arvix_raw.html](https://github.com/LFoster03/nlp-06-nlp-pipeline/blob/main/data/raw/new_arvix_raw.html)
 
 Challenges:
 - Extracting meaningful content from structured HTML
@@ -45,15 +45,15 @@ These were handled using targeted parsing techniques and structured extraction.
 I implemented a structured NLP pipeline using the EVTAL framework, which is a way to process text through multiple steps to generate insights.
 
 Evidence:
-- Extract stage: `src/nlp/stage01_extract.py`
-- Validate stage: `src/nlp/stage02_validate_foster.py`
-- Transform stage: `src/nlp/stage03_transform_foster.py`
-- Analyze stage: `src/nlp/stage04_analyze_foster.py`
-- Load stage: `src/nlp/stage05_load.py`
+- Extract stage: [src/nlp/stage01_extract.py](https://github.com/LFoster03/nlp-06-nlp-pipeline/blob/main/src/nlp/stage01_extract.py)
+- Validate stage: [src/nlp/stage02_validate_foster.py](https://github.com/LFoster03/nlp-06-nlp-pipeline/blob/main/src/nlp/stage02_validate_foster.py)
+- Transform stage: [src/nlp/stage03_transform_foster.py](https://github.com/LFoster03/nlp-06-nlp-pipeline/blob/main/src/nlp/stage03_transform_foster.py)
+- Analyze stage: [src/nlp/stage04_analyze_foster.py](https://github.com/LFoster03/nlp-06-nlp-pipeline/blob/main/src/nlp/stage04_analyze_foster.py)
+- Load stage: [src/nlp/stage05_load.py](https://github.com/LFoster03/nlp-06-nlp-pipeline/blob/main/src/nlp/stage05_load.py)
 
 **Extract**
 - Retrieved HTML using the configured URL
-- Saved raw HTML to: `data/raw/new_arvix_raw.html`
+- Raw HTML stored at: [data/raw/new_arvix_raw.html](https://github.com/LFoster03/nlp-06-nlp-pipeline/blob/main/data/raw/new_arvix_raw.html)
 
 **Validate**
 - Verified that expected content (title and abstract) exists before processing
@@ -64,14 +64,13 @@ Evidence:
 
 **Analyze**
 - Computed token frequency distributions using Counter
-- Generated a bar chart of the top tokens: `docs/images/new_arvix_top_tokens.png`
-- Created a word cloud visualization: `docs/images/new_arvix_wordcloud.png`
+- Generated a bar chart of the top tokens: [docs/images/new_arvix_top_tokens.png](https://github.com/LFoster03/nlp-06-nlp-pipeline/blob/main/docs/images/new_arvix_top_tokens.png)
+- Created a word cloud visualization: [docs/images/new_arvix_wordcloud.png](https://github.com/LFoster03/nlp-06-nlp-pipeline/blob/main/docs/images/new_arvix_wordcloud.png)
 - Calculated and reviewed summary statistics (token count, unique tokens, type-token ratio)
 - Logged top tokens and statistics for inspection in the pipeline output
 
 **Load**
-- Saved structured output to:
-  `data/processed/new_arvix_processed.csv`
+- Saved structured output to:[data/processed/new_arvix_processed.csv](https://github.com/LFoster03/nlp-06-nlp-pipeline/blob/main/data/processed/new_arvix_processed.csv)
 
 ---
 
@@ -85,11 +84,11 @@ I computed the following signals:
 - Author count and metadata extraction
 
 These signals were generated during the transformation and analysis stages and stored in:
-- `data/processed/new_arvix_processed.csv`
+- [data/processed/new_arvix_processed.csv](https://github.com/LFoster03/nlp-06-nlp-pipeline/blob/main/data/processed/new_arvix_processed.csv)
 
 I also generated visual outputs:
-- Bar chart of top tokens: `docs/images/new_arvix_top_tokens.png`
-- Word cloud visualization: `docs/images/new_arvix_wordcloud.png`
+- Bar chart: [docs/images/new_arvix_top_tokens.png](https://github.com/LFoster03/nlp-06-nlp-pipeline/blob/main/docs/images/new_arvix_top_tokens.png)
+- Word cloud: [docs/images/new_arvix_wordcloud.png](https://github.com/LFoster03/nlp-06-nlp-pipeline/blob/main/docs/images/new_arvix_wordcloud.png)
 
 These methods reflect unigram-based NLP analysis, where patterns in word frequency help identify key topics in text.
 
@@ -111,11 +110,11 @@ These results show that combining word counts with simple metrics helps make the
 ## Representative Work
 
 ### Module 6 NLP Pipeline
-- https://github.com/LFoster03/nlp-06-nlp-pipeline
+- [View Project](https://github.com/LFoster03/nlp-06-nlp-pipeline)
 - This project demonstrates a complete EVTAL pipeline for extracting and analyzing text from a web source.
 
 ### Module 5 Web Documents
-- https://github.com/LFoster03/nlp-05-web-documents
+- [View Project](https://github.com/LFoster03/nlp-05-web-documents)
 - This project shows the foundational steps of HTML extraction and text processing.
 
 ---
@@ -134,8 +133,7 @@ These results show that combining word counts with simple metrics helps make the
 ---
 
 ## Portfolio Links
-
-- Module 6 repository: https://github.com/LFoster03/nlp-06-nlp-pipeline
+- [Module 6 Repository](https://github.com/LFoster03/nlp-06-nlp-pipeline)
 
 ---
 
