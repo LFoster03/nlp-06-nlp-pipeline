@@ -40,15 +40,15 @@ These were handled using targeted parsing techniques and structured extraction.
 
 ---
 
-## Pipeline Structure (EVTL)
+## Pipeline Structure (EVTAL)
 
-I implemented a structured NLP pipeline using the EVTL framework, which is a standard way to process text through multiple steps to generate insights.
+I implemented a structured NLP pipeline using the EVTAL framework, which is a way to process text through multiple steps to generate insights.
 
 Evidence:
 - Extract stage: `src/nlp/stage01_extract.py`
 - Validate stage: `src/nlp/stage02_validate_foster.py`
 - Transform stage: `src/nlp/stage03_transform_foster.py`
-- Analyze stage: `scr/nlp/stage04_analyze_foster.py`
+- Analyze stage: `src/nlp/stage04_analyze_foster.py`
 - Load stage: `src/nlp/stage05_load.py`
 
 **Extract**
@@ -61,6 +61,13 @@ Evidence:
 **Transform**
 - Cleaned and tokenized the extracted text
 - Prepared data for analysis
+
+**Analyze**
+- Computed token frequency distributions using Counter
+- Generated a bar chart of the top tokens: `docs/images/new_arvix_top_tokens.png`
+- Created a word cloud visualization: `docs/images/new_arvix_wordcloud.png`
+- Calculated and reviewed summary statistics (token count, unique tokens, type-token ratio)
+- Logged top tokens and statistics for inspection in the pipeline output
 
 **Load**
 - Saved structured output to:
@@ -92,12 +99,12 @@ These methods reflect unigram-based NLP analysis, where patterns in word frequen
 
 The analysis revealed several useful patterns:
 
-- The abstract contained over 121 cleaned tokens, indicating dense technical content
-- A high type-token ratio showed strong vocabulary diversity
-- Frequently occurring words highlighted key themes such as system behavior and vulnerabilities
-- Visualizations (bar chart and word cloud) made dominant terms easier to interpret
+- The abstract contained over 121 cleaned tokens, indicating dense technical content.
+- A high type-token ratio showed strong vocabulary diversity.
+- Frequently occurring words highlighted the theme of the file such as chemical, cores, dense, ratio.
+- Visualizations (bar chart and word cloud) made dominant terms easier to interpret.
 
-These results demonstrate how combining frequency analysis with derived metrics improves understanding of unstructured text.
+These results show that combining word counts with simple metrics helps make the text easier to understand.
 
 ---
 
@@ -105,7 +112,7 @@ These results demonstrate how combining frequency analysis with derived metrics 
 
 ### Module 6 NLP Pipeline
 - https://github.com/LFoster03/nlp-06-nlp-pipeline
-- This project demonstrates a complete EVTL pipeline for extracting and analyzing text from a web source.
+- This project demonstrates a complete EVTAL pipeline for extracting and analyzing text from a web source.
 
 ### Module 5 Web Documents
 - https://github.com/LFoster03/nlp-05-web-documents
@@ -134,10 +141,10 @@ These results demonstrate how combining frequency analysis with derived metrics 
 
 ## Connection to Language Models
 
-This project reflects foundational NLP concepts used in modern language models:
+This project shows the basic ideas behind how modern language models work:
 
-- Frequency analysis relates to unigram and n-gram models
-- Structured text preprocessing enables downstream prediction tasks
-- Clean, well-prepared corpora improve model performance
+- Counting word frequency is similar to early models like unigram and n-gram.
+- Cleaning and organizing text helps models make better predictions.
+- Better, cleaner data leads to better results.
 
-These principles are demonstrated in simplified form using tools like Toy GPT and scale to modern transformer-based systems.
+These ideas are shown in a simple way using tools like Toy GPT and are used in more advanced systems today.
