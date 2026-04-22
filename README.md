@@ -33,6 +33,8 @@ The emphasis is on correctness, inspectability, and repeatability:
 every stage has explicit inputs, outputs, and logging,
 and intermediate artifacts are preserved for verification.
 
+- [Portfolio Link](https://github.com/LFoster03/nlp-06-nlp-pipeline/blob/main/docs/nlp-portfolio.md)
+
 ## This Project
 
 This project demonstrates how to work with
