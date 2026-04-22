@@ -112,6 +112,7 @@ These results show that combining word counts with simple metrics helps make the
 ### Module 6 NLP Pipeline
 - [View Project](https://github.com/LFoster03/nlp-06-nlp-pipeline)
 - This project demonstrates a complete EVTAL pipeline for extracting and analyzing text from a web source.
+- [Github Pages Site](https://lfoster03.github.io/nlp-06-nlp-pipeline/)
 
 ### Module 5 Web Documents
 - [View Project](https://github.com/LFoster03/nlp-05-web-documents)
